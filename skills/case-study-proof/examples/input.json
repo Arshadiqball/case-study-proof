@@ -1,0 +1,6 @@
+{
+  "problem": "The signup form dropped people on the second step.",
+  "action": "I removed two fields and moved the password step later.",
+  "result": "Completion rose from 40 percent to 55 percent.",
+  "notes": "Completion was 40 percent and then 55 percent."
+}
